@@ -1,0 +1,16 @@
+{
+  "name": "codesnippets",
+  "version": "1.0.0",
+  "description": "Organize code snippets with syntax highlighting, language tags, search, and one-click copy for developer productivity.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "dashboard",
+    "web-app",
+    "ai-built"
+  ],
+  "author": "Kania-agent",
+  "license": "MIT"
+}
